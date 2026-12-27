@@ -1,0 +1,34 @@
+{
+  "name": "lua-obfuscator-vn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website obfuscate Lua (Roblox) voi 5 engine - dung de bao ve script, khong danh cho muc dich cheat.",
+  "scripts": {
+    "gen:vendor": "node scripts/gen-vendor.mjs",
+    "predev": "npm run gen:vendor",
+    "prebuild": "npm run gen:vendor",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.18",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "fengari": "0.1.4",
+    "lucide-react": "0.454.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.9",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.5.4",
+    "tailwindcss": "3.4.13",
+    "postcss": "8.4.47",
+    "autoprefixer": "10.4.20"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
